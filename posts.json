@@ -983,15 +983,16 @@
   },
   {
     "id": "115",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-01T13:00:00.000Z",
     "title": "El 45% de las nuevas startups elegidas en Start-Up Chile ya son AI-Native (y están aplicando el modelo Camello)",
     "text": "El 45% de las nuevas startups seleccionadas en programas clave como Start-Up Chile ya tienen la inteligencia artificial en el centro de su producto.\n\nPero el dato más interesante no es ese.\nEs en qué industrias están construyendo y cómo están creciendo:\n\n1. Salieron del marketing y entraron a industrias duras:\nAgricultura, minería, gestión de agua (como Ainwater, que acaba de cerrar ronda para expandirse a Brasil) y operaciones B2B. Problemas reales donde las empresas sí pagan por ahorrar costos.\n\n2. Adiós al \"unicornio que quema caja\", bienvenido el modelo \"Camello\":\nLos nuevos founders en Chile ya no buscan levantar rondas gigantes para sobrevivir a pérdidas. Diseñan equipos compactos que cuidan la caja, cobran desde el primer mes y resisten cualquier sequía de capital.\n\n3. Chile como laboratorio B2B antes de escalar a México y Brasil:\nCon la rápida adopción de IA en empresas chilenas, validar ventas locales en 90 días se volvió el mejor trampolín para conquistar toda Latinoamérica.\n\n¿Qué startup chilena de base tecnológica te ha sorprendido este año y crees que va a dar que hablar en 2027?",
     "image": "https://linkedin-nico.onrender.com/media/post-115.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-01T16:05:54.504Z",
     "author": "Radar Startups Chile",
     "originalUrl": "https://startupchile.org/",
-    "category": "Startups & Ecosistema Chile"
+    "category": "Startups & Ecosistema Chile",
+    "composioPostId": "urn:li:share:7533562027089387520"
   },
   {
     "id": "116",
