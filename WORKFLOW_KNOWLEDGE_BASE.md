@@ -74,6 +74,12 @@ Este documento es la **fuente única de verdad (Single Source of Truth)** para e
   1. Se agregó debounce y set de IDs en tránsito (`approvingIds`) en `public/app.js`.
   2. En `server.js` (`/api/posts/:id/approve`), si el post ya está en estado `scheduled` o `published`, se retorna el post existente de forma idempotente sin duplicar slots en el calendario.
 
+### ❌ Error 5: Huecos de Publicación sin Posts (Caso 30 Nov y 1 Dic 2026)
+- **Causa Raíz:** No hubo falla en el motor ni en Composio (los posts `#109` a `#113` salieron con 100% de éxito). Los dos días sin publicación ocurrieron por dos huecos en el calendario: (1) el post `#114` (Lunes 30 Nov) fue eliminado desde el dashboard (`0c736b2`), dejando ese lunes vacío sin correr el resto de la cola, y (2) la tanda `#112`–`#126` había dejado los martes vacíos.
+- **Solución Aplicada:**
+  1. Se replanificó toda la cola restante (`#115` a `#126`) de forma continua **de Lunes a Viernes (incluyendo todos los martes)** sin ningún día hábil vacío, empezando hoy martes 1 de diciembre hasta el miércoles 16 de diciembre.
+  2. Regla permanente: **Jamás dejar martes vacíos** al programar nuevas tandas y verificar que no queden huecos tras eliminar un post del dashboard.
+
 ---
 
 ## ✍️ 4. Guía Editorial y Calibración Anti-Slop (@nico.innova — v2.0 Auditoría 365 Días)
