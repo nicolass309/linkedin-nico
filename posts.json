@@ -996,12 +996,12 @@
   },
   {
     "id": "116",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-02T13:00:00.000Z",
     "title": "De 4 estudiantes del MIT a un acuerdo histórico de $60.000M: cómo Cursor conquistó el mundo sin gastar millones en marketing",
     "text": "Cuatro estudiantes que dejaron el MIT armaron un editor de código con IA y terminaron protagonizando uno de los hitos más grandes en la historia del software: Cursor (Anysphere), valorizado en la órbita de los $60.000 millones con su acuerdo con SpaceX.\n\nLo más increíble de su historia no es el monto.\nEs cómo lograron crecer más rápido que casi cualquier empresa de software antes que ellos sin un equipo gigante de marketing:\n\n1. Cero fricción desde el segundo uno:\nEn vez de obligar a los programadores a aprender una herramienta desde cero, construyeron sobre VS Code. En 2 minutos ya estabas trabajando con tus mismos atajos y extensiones.\n\n2. El producto era el anuncio:\nNo pagaron campañas corporativas aburridas. Miles de desarrolladores grabaron videos de 30 segundos mostrando cómo el editor completaba archivos enteros solos y los subieron a X y LinkedIn.\n\n3. Obsesión silenciosa por la velocidad:\nMientras otros CEOs daban entrevistas todos los días, Michael Truell y su equipo pasaron meses encerrados haciendo que la herramienta fuera 10 veces más rápida que la competencia.\n\nCuando tu producto se puede demostrar en 15 segundos de video y deja a la gente con la boca abierta, no necesitas convencer a nadie de comprarlo.\n\n¿Cuál ha sido la herramienta tecnológica que más te ha sorprendido usar en los últimos meses?",
     "image": "https://linkedin-nico.onrender.com/media/post-116.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-02T13:00:00.000Z",
     "author": "Casos de Estudio Silicon Valley",
     "originalUrl": "https://www.cursor.com/",
     "category": "Startups & Producto"
