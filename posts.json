@@ -1008,15 +1008,16 @@
   },
   {
     "id": "117",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-03T13:00:00.000Z",
     "title": "Google acaba de mostrar el siguiente paso después de los chatbots: agentes que operan tu Mac y crean mundos 3D en vivo",
     "text": "Google acaba de dejar claro hacia dónde va la inteligencia artificial en 2027 (y ya no tiene nada que ver con escribir preguntas en un chat).\n\nCon sus últimas actualizaciones de Gemini Omni Flash y el acceso para desarrolladores a Genie 4, el salto es evidente:\n\n1. De \"responder texto\" a controlar tu computador:\nLas nuevas capacidades nativas para Mac permiten que un agente mire tu pantalla, cruce información entre distintas aplicaciones y ejecute una tarea completa sin que tengas que copiar y pegar nada.\n\n2. Mundos 3D interactivos en tiempo real (Genie 4):\nLo que antes requería meses de diseño 3D y equipos de simulación, hoy empieza a generarse de forma interactiva en segundos.\n\n¿Por qué esto importa para cualquier empresa o fundador hoy?\n\nPorque el software tradicional lleno de botones, menús y formularios eternos tiene los días contados.\nEl usuario moderno ya no quiere aprender a usar tu plataforma; quiere decirle qué resultado necesita y que el sistema lo ejecute de principio a fin.\n\n¿En tu trabajo diario ya estás usando agentes que ejecutan tareas en tu computador o sigues usando la IA solo como un buscador mejorado?",
     "image": "https://linkedin-nico.onrender.com/media/post-117.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-03T13:54:16.061Z",
     "author": "Frontera Tecnológica",
     "originalUrl": "https://deepmind.google/",
-    "category": "Noticias IA & Futuro"
+    "category": "Noticias IA & Futuro",
+    "composioPostId": "urn:li:share:7534253674806738944"
   },
   {
     "id": "118",
