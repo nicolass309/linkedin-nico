@@ -1021,15 +1021,16 @@
   },
   {
     "id": "118",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-04T13:00:00.000Z",
     "title": "Este fundador de 21 años en San Francisco solo contrata dos perfiles en su startup: builders o influencers",
     "text": "Roy Lee, un fundador de 21 años en San Francisco (Cluely), resumió en una frase la regla que hoy incomoda a todas las empresas tradicionales de tecnología:\n\n\"En mi startup solo contratamos dos tipos de personas: builders (los que construyen el producto) o influencers (los que consiguen distribución).\"\n\nAunque su estilo polémico divide aguas en Silicon Valley, el diagnóstico detrás de esa frase es 100% real:\n\nHace cinco años, el cuello de botella era construir el software.\nHoy, construir una aplicación toma días. El verdadero cuello de botella es lograr que alguien se entere de que existes en un mercado saturado de miles de herramientas nuevas cada semana.\n\nLo que están haciendo las startups que crecen rápido en 2026:\n\n→ El fundador deja de esconderse detrás del logo y convierte su perfil personal en el canal principal de ventas.\n→ Cada lanzamiento sale acompañado de una demo corta en video que cualquiera entiende en 30 segundos.\n→ Tratan la atención en redes con la misma disciplina que el producto.\n\nPuedes tener el mejor software del continente, pero si nadie sabe que existes, estás destinado a quebrar en silencio.\n\n¿Estás de acuerdo con esta regla o crees que todavía se puede crecer fuerte sin visibilidad personal del fundador?",
     "image": "https://linkedin-nico.onrender.com/media/post-118.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-04T15:53:26.100Z",
     "author": "Inspirado en Roy Lee (SF)",
     "originalUrl": "https://www.linkedin.com/in/roy-lee-goat/",
-    "category": "Startups & Distribución"
+    "category": "Startups & Distribución",
+    "composioPostId": "urn:li:share:7534646051912245248"
   },
   {
     "id": "119",
