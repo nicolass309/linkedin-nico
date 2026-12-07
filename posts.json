@@ -1034,15 +1034,16 @@
   },
   {
     "id": "119",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-07T13:00:00.000Z",
     "title": "OpenAI lanzó GPT-6 Cyber y GPT-Live-1.1: las dos industrias tradicionales que más rápido van a cambiar en 2027",
     "text": "OpenAI acaba de soltar dos lanzamientos silenciosos que van a golpear directo a dos industrias gigantescas que mueven miles de millones de dólares:\n\n1. GPT-6 Cyber (Ciberseguridad autónoma):\nUn modelo especializado en detectar vulnerabilidades de software de forma continua antes de que un atacante las encuentre. Lo que antes hacía una consultora externa una vez al año con auditorías carísimas, ahora corre de forma automática todos los días.\n\n2. GPT-Live-1.1 en API (Voz en tiempo real):\nInfraestructura de voz con latencia casi humana diseñada para atender llamadas telefónicas, agendar reuniones, calificar clientes y resolver soporte 24/7 sin sonar a contestadora robótica.\n\nSi lideras una empresa de servicios, una clínica, una inmobiliaria o un call center en Latinoamérica, la ventaja competitiva ya no está en contratar más turnos para contestar el teléfono.\n\nEstá en usar esta tecnología para que ningún cliente espere más de 30 segundos por una respuesta útil, mientras tu equipo humano se enfoca solo en cerrar los casos complejos.\n\n¿Cuál de estas dos áreas crees que va a transformarse más rápido en las empresas de Chile y Latam?",
     "image": "https://linkedin-nico.onrender.com/media/post-119.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-07T22:47:50.433Z",
     "author": "Radar IA Aplicada",
     "originalUrl": "https://openai.com/",
-    "category": "IA & Negocios B2B"
+    "category": "IA & Negocios B2B",
+    "composioPostId": "urn:li:share:7535837503472177153"
   },
   {
     "id": "120",
