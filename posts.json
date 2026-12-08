@@ -1047,15 +1047,16 @@
   },
   {
     "id": "120",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-08T13:00:00.000Z",
     "title": "Todos creen que automatizar una empresa cuesta $30.000 dólares. Estas son las 3 únicas automatizaciones que se pagan solas en 14 días",
     "text": "Todos creen que automatizar una empresa con inteligencia artificial requiere proyectos de $30.000 dólares y seis meses de consultoría.\n\nLa realidad que vemos todos los días en empresas B2B en Chile es exactamente la opuesta: los proyectos gigantes suelen quedar botados, mientras que 3 flujos simples se pagan solos en las primeras dos semanas.\n\nSi eres dueño o gerente y quieres retorno real de caja (no presentaciones bonitas), parte por aquí:\n\n1. Respuesta y calificación en menos de 2 minutos:\nCuando un prospecto escribe por WhatsApp o formulario web, un agente responde al instante, hace 3 preguntas filtro y agenda directo en el calendario del vendedor si califica. Dejas de perder el 50% de tus leads por demorar horas en contestar.\n\n2. CRM sin digitación manual:\nCada reunión comercial se transcribe sola, extrae acuerdos, presupuesto y objeciones, y actualiza el CRM automáticamente. Tus vendedores recuperan más de 10 horas semanales.\n\n3. Facturas, documentos y cobranza:\nExtracción automática de PDFs hacia tus planillas o sistema contable y seguimiento amable de pagos pendientes sin perseguir clientes a mano.\n\nGuarda esta lista para revisar cuál de estas 3 fugas está costando más plata hoy en tu operación.",
     "image": "https://linkedin-nico.onrender.com/media/post-120.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-08T19:56:46.703Z",
     "author": "Operaciones & Automatización B2B",
     "originalUrl": "https://www.linkedin.com/",
-    "category": "Automatización & Negocios B2B"
+    "category": "Automatización & Negocios B2B",
+    "composioPostId": "urn:li:share:7536156842733764608"
   },
   {
     "id": "121",
