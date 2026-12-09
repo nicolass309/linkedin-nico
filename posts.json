@@ -1060,15 +1060,16 @@
   },
   {
     "id": "121",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-09T13:00:00.000Z",
     "title": "La regla silenciosa de los creadores con menos de 20.000 seguidores en San Francisco que superan 500.000 vistas cada semana",
     "text": "Estuve analizando decenas de cuentas de fundadores en San Francisco con menos de 20.000 seguidores que logran superar las 500.000 impresiones por publicación en LinkedIn.\n\nNo tienen equipos gigantes de marketing ni compran alcance.\nPero todos repiten exactamente 4 reglas que el 95% de las empresas ignora:\n\n1. Cero fotos genéricas de banco de imágenes:\nNunca suben un edificio de vidrio ni dos personas sonriendo frente a un laptop. Usan capturas reales de su pantalla, gráficos con un solo dato brutal o videos cortos de 45 segundos mostrando cómo funciona algo de verdad.\n\n2. Textos cortos que se leen en 30 segundos:\nEntre 800 y 1.300 caracteres. Frases cortas, mucho espacio en blanco y cero palabras rebuscadas que suenen a informe corporativo.\n\n3. Cuentan lo que construyen hoy, no teoría del pasado:\nComparten sus errores reales, sus costos exactos y lo que probaron esta misma semana. La transparencia genera 10 veces más confianza que parecer perfecto.\n\n4. Están presentes en la primera hora:\nNo publican y cierran la pestaña. Responden cada comentario durante los primeros 60 minutos para abrir conversaciones reales.\n\nLinkedIn ya no premia al que tiene más seguidores; premia al que logra detener el pulgar con algo auténtico y útil.\n\n¿Cuál de estas 4 reglas crees que es la más difícil de mantener de forma constante?",
     "image": "https://linkedin-nico.onrender.com/media/post-121.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-09T18:15:05.538Z",
     "author": "Ingeniería Inversa LinkedIn",
     "originalUrl": "https://www.linkedin.com/",
-    "category": "Crecimiento & Estrategia Digital"
+    "category": "Crecimiento & Estrategia Digital",
+    "composioPostId": "urn:li:share:7536493639582040065"
   },
   {
     "id": "122",
