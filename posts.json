@@ -1085,15 +1085,16 @@
   },
   {
     "id": "123",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-11T13:00:00.000Z",
     "title": "Mark Zuckerberg y Stripe acaban de abrir la puerta a los asistentes que compran y pagan solos por ti",
     "text": "Mark Zuckerberg acaba de mostrar hacia dónde se mueve el comercio electrónico en 2027 (y casi ningún dueño de tienda online en Latinoamérica lo está viendo venir).\n\nMeta expandió su asistente autónomo Muse conectado directamente con Stripe y billeteras digitales para ejecutar compras, reservas de viajes y pagos completos sin que el usuario tenga que entrar a una página web ni llenar un carrito.\n\nEsto tiene nombre en Silicon Valley: Comercio Agéntico (Agentic Commerce).\n\n¿Qué cambia para cualquier negocio que venda por internet hoy?\n\n1. El cliente deja de buscar en 10 pestañas:\nEn vez de navegar por tu sitio web viendo banners y pop-ups, el usuario le dice a su asistente: \"Cómprame este producto al mejor precio con despacho para mañana\".\n\n2. Si tus datos no están ordenados, te vuelves invisible:\nLos agentes compran donde el inventario, el precio y las condiciones de envío están limpios y accesibles vía API. No se dejan convencer por un anuncio bonito.\n\n3. El checkout de 5 pasos murió:\nEl pago ocurre de forma nativa dentro de la conversación en segundos.\n\nSi hoy dependes 100% de que la gente haga clic en anuncios y navegue tu web, el terreno acaba de cambiar debajo de tus pies.\n\n¿Te sentirías cómodo dejando que un asistente de IA compre y pague por ti tus compras habituales?",
     "image": "https://linkedin-nico.onrender.com/media/post-123.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-11T15:46:24.438Z",
     "author": "Noticias Big Tech & E-commerce",
     "originalUrl": "https://stripe.com/",
-    "category": "IA & Comercio Digital"
+    "category": "IA & Comercio Digital",
+    "composioPostId": "urn:li:share:7537180997881221120"
   },
   {
     "id": "124",
