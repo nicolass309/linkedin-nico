@@ -1098,15 +1098,16 @@
   },
   {
     "id": "124",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-14T13:00:00.000Z",
     "title": "Apple acaba de poner un freno de emergencia a los agentes de IA en Mac (y casi nadie entendió la jugada real de Tim Cook)",
     "text": "Apple acaba de lanzar controles de seguridad estrictos y advertencias directas en macOS contra los nuevos agentes de IA que piden acceso total a tu computador.\n\nMuchos salieron a criticar a Tim Cook diciendo que Apple \"llegó tarde a la carrera de la inteligencia artificial\".\n\nPero si miras el tablero completo, la jugada de Apple es mucho más fría y estratégica de lo que parece:\n\n1. El riesgo real de darle las llaves de tu empresa a un agente:\nMiles de profesionales están instalando herramientas que piden permiso total de disco, correos y contraseñas. Un solo error o ataque de inyección puede exponer toda la información confidencial de una compañía en segundos.\n\n2. Mientras todos pelean por modelos en la nube, Apple vende el hardware:\nLos Mac Mini y Mac Studio se convirtieron en la máquina favorita de fundadores e ingenieros para correr modelos de IA de forma 100% local y privada sin subir datos sensibles a servidores externos.\n\nApple nunca busca ser el primero en lanzar una tecnología; busca controlar la confianza, el hardware y el estándar de privacidad cuando el mercado se asusta.\n\n¿Confías en darle acceso completo a tu computador a un agente de IA o prefieres mantener barreras estrictas de privacidad?",
     "image": "https://linkedin-nico.onrender.com/media/post-124.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-14T17:16:14.751Z",
     "author": "Análisis Big Tech & Estrategia",
     "originalUrl": "https://techcrunch.com/",
-    "category": "Tecnología & Estrategia"
+    "category": "Tecnología & Estrategia",
+    "composioPostId": "urn:li:share:7538290770139590657"
   },
   {
     "id": "125",
