@@ -1111,15 +1111,16 @@
   },
   {
     "id": "125",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-15T13:00:00.000Z",
     "title": "Los datos internos de Stripe revelan por qué las startups de IA facturan mucho más rápido que el software tradicional",
     "text": "Patrick Collison (CEO de Stripe) tiene una ventaja única para leer la economía digital antes que nadie: por sus servidores pasan los pagos de millones de empresas en todo el mundo.\n\nLos datos recientes de Stripe confirman un quiebre histórico en cómo se hace dinero con software:\nLas nuevas startups de IA están escalando su facturación a una velocidad que aplasta al modelo clásico de SaaS de la última década.\n\n¿Por qué están creciendo tan rápido si el mercado está más competitivo que nunca?\n\n1. Se acabó cobrar por \"licencia de usuario\" (per-seat):\nAntes le vendías a una empresa un software a $30 dólares por empleado para que ellos hicieran el trabajo. Hoy les cobras por resultado entregado: llamadas atendidas, facturas conciliadas o reuniones agendadas.\n\n2. El cliente ve el ahorro en la primera semana:\nYa no tienes que convencer a un gerente de pagar por una herramienta que su equipo tardará 3 meses en aprender a usar. Si el sistema resuelve el trabajo desde el día uno, se aprueba el presupuesto en una reunión.\n\n3. El mercado de servicios es 10 veces más grande que el de software:\nLas startups de IA ya no compiten por el presupuesto de TI; compiten por el presupuesto de operación y ventas de la empresa.\n\nSi vendes B2B hoy, revisa tu modelo de precios: ¿estás vendiendo una herramienta más o estás vendiendo un resultado medible?",
     "image": "https://linkedin-nico.onrender.com/media/post-125.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-15T13:22:52.709Z",
     "author": "Inspirado en Patrick Collison (Stripe)",
     "originalUrl": "https://stripe.com/",
-    "category": "Startups & Modelos de Negocio"
+    "category": "Startups & Modelos de Negocio",
+    "composioPostId": "urn:li:share:7538594428903591936"
   },
   {
     "id": "126",
