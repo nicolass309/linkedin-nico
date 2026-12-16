@@ -1124,15 +1124,16 @@
   },
   {
     "id": "126",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-16T13:00:00.000Z",
     "title": "Por qué las empresas más rentables de 2027 no van a vender software, van a vender trabajo terminado",
     "text": "Jeff Bezos repetía una pregunta que hoy separa a las empresas que sobreviven de las que desaparecen:\n\"¿Qué NO va a cambiar en los próximos 10 años?\"\n\nLos clientes siempre van a querer resultados más rápidos, más baratos y con menos esfuerzo.\n\nY ahí está la trampa en la que están atrapadas miles de empresas de software hoy:\nSiguen construyendo paneles llenos de gráficos, botones y configuraciones esperando que el cliente tenga tiempo para operarlos.\n\nLa verdad incómoda es que ningún gerente general quiere otro dashboard más donde iniciar sesión.\nLo que quiere es el trabajo terminado.\n\nMira cómo está cambiando la ecuación de valor hacia 2027:\n\n→ Antes: Vendías un CRM para que un vendedor llenara datos a mano.\n→ Ahora: Vendes un sistema que escucha la reunión, actualiza el CRM solo y deja el seguimiento listo.\n\n→ Antes: Vendías una plataforma contable para que alguien subiera 200 facturas.\n→ Ahora: Vendes la conciliación resuelta y lista para aprobar con un clic.\n\nLas compañías que entiendan este paso de \"vender herramientas\" a \"entregar trabajo terminado\" van a capturar márgenes que nunca existieron en la industria tradicional.\n\nEn tu negocio hoy, ¿le estás dando más trabajo a tu cliente para usar tu servicio o le estás quitando trabajo de encima?",
     "image": "https://linkedin-nico.onrender.com/media/post-126.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-16T17:35:34.902Z",
     "author": "Estrategia & Futuro B2B",
     "originalUrl": "https://www.ycombinator.com/",
-    "category": "Negocios & Emprendimiento"
+    "category": "Negocios & Emprendimiento",
+    "composioPostId": "urn:li:share:7539020411426988032"
   },
   {
     "id": "127",
