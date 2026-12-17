@@ -1137,15 +1137,16 @@
   },
   {
     "id": "127",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-17T13:00:00.000Z",
     "title": "OpenAI y Anthropic acaban de lanzar una alerta conjunta histórica: adelantan el salto a criptografía post-cuántica para inicios de 2027",
     "text": "Cuando dos competidores feroces como OpenAI y Anthropic salen juntos a emitir una alerta de seguridad coordinada con el gobierno de Estados Unidos, conviene dejar de hacer scroll y prestar atención.\n\nA inicios de diciembre anunciaron que, al probar sus modelos más avanzados, detectaron de forma independiente vulnerabilidades matemáticas profundas en estándares criptográficos antiguos.\n\nEl resultado fue inmediato:\nAdelantaron la transición obligatoria hacia criptografía post-cuántica para los primeros meses de 2027.\n\n¿Por qué esto importa mucho más allá de los laboratorios de Silicon Valley?\n\n1. La ciberseguridad pasó a ser el verdadero cuello de botella de la IA:\nDurante tres años hablamos de quién escribía mejores textos o mejores imágenes. En 2027 la conversación real en directorios y bancos será quién puede defender sus sistemas contra agentes autónomos capaces de encontrar fallos en minutos.\n\n2. Oportunidad gigante para startups B2B:\nCada vez que cambia un estándar de seguridad global, miles de bancos, aseguradoras y corporaciones necesitan migrar sus sistemas rápido.\n\nEn tecnología, las mayores oportunidades de negocio no nacen solo de construir lo nuevo, sino de proteger lo que el resto ya no puede mantener seguro.\n\n¿En tu empresa ya están revisando sus estándares de ciberseguridad de cara a 2027 o el tema todavía ni entra en tabla?",
     "image": "https://linkedin-nico.onrender.com/media/post-127.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-17T16:55:18.462Z",
     "author": "Noticias Frontera & Ciberseguridad",
     "originalUrl": "https://openai.com/",
-    "category": "IA & Ciberseguridad"
+    "category": "IA & Ciberseguridad",
+    "composioPostId": "urn:li:share:7539372664692293632"
   },
   {
     "id": "128",
