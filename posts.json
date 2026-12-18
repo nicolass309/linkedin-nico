@@ -1150,15 +1150,16 @@
   },
   {
     "id": "128",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-18T13:00:00.000Z",
     "title": "La novela más intensa de Silicon Valley en 2026 acaba de cerrar: Jensen Huang fue restituido por unanimidad en Nvidia",
     "text": "Si hubo una historia que mantuvo en vilo a toda la industria tecnológica este fin de año, fue el terremoto interno en Nvidia.\n\nTras renunciar en medio de cuestionamientos de gobernanza y desatar una carta abierta histórica (\"Stand With Jensen\") respaldada por Elon Musk, Garry Tan y cientos de miles de firmas, el directorio de Nvidia dio marcha atrás y restituyó a Jensen Huang por unanimidad.\n\nMás allá del drama corporativo, este episodio deja una verdad incómoda que todo directorio y fundador debería entender:\n\nEn industrias que cambian cada 90 días, el fundador técnico no es un ejecutivo reemplazable más en el organigrama.\nEs quien sostiene la velocidad de ejecución, la confianza de los clientes y el mapa estratégico completo (en el caso de Nvidia, más de $65.000 millones en alianzas e inversiones en startups de IA).\n\nCuando una empresa tradicional prioriza la burocracia por sobre la velocidad, pierde en años.\nCuando una empresa de frontera pierde a su líder técnico en medio de una carrera global, puede perder en semanas.\n\n¿Crees que el regreso de Jensen Huang blinda el liderazgo de Nvidia para 2027 o el susto ya obligó a sus clientes a diversificar proveedores?",
     "image": "https://linkedin-nico.onrender.com/media/post-128.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-18T16:26:50.807Z",
     "author": "Pulso Silicon Valley",
     "originalUrl": "https://www.nvidia.com/",
-    "category": "Liderazgo & Big Tech"
+    "category": "Liderazgo & Big Tech",
+    "composioPostId": "urn:li:share:7539727890716905473"
   },
   {
     "id": "129",
