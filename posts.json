@@ -1163,15 +1163,16 @@
   },
   {
     "id": "129",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-21T13:00:00.000Z",
     "title": "Latinoamérica ya tiene su primer unicornio nativo de IA: el caso de Enter y qué significa para los founders de la región",
     "text": "Durante años se repitió que los verdaderos unicornios de inteligencia artificial solo podían nacer en San Francisco.\n\nEste 2026 Latinoamérica rompió ese techo: la legaltech brasileña Enter se consolidó como el primer unicornio nativo de IA de la región.\n\nY lo más valioso para cualquier founder en Chile, Colombia, México o Argentina no es el titular de prensa, sino CÓMO lo lograron:\n\n1. No construyeron un \"ChatGPT latinoamericano\":\nAtacaron un problema brutal, aburrido y carísimo que nadie quería tocar: la litigación masiva y los procesos legales repetitivos que les cuestan cientos de millones a bancos, aerolíneas y empresas de retail en la región.\n\n2. Ventaja local imposible de copiar desde afuera:\nUna startup en Silicon Valley no entiende el laberinto judicial, tributario ni regulatorio de Latinoamérica. Quien resuelve esa fricción con agentes especializados construye un foso defensivo real.\n\n3. Crecimiento con métricas sanas:\nLos fondos regionales (como Kaszek y Monashees) están buscando exactamente eso para 2027: empresas que usen IA para resolver cuellos de botella reales donde las corporaciones ya tienen presupuesto asignado.\n\nSi estás buscando qué construir en 2027, deja de mirar industrias de moda y busca el proceso más lento, burocrático y costoso de tu país.\n\n¿Qué industria tradicional en Latinoamérica crees que va a producir el próximo unicornio de IA?",
     "image": "https://linkedin-nico.onrender.com/media/post-129.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-21T17:22:31.210Z",
     "author": "Radar Startups Latam",
     "originalUrl": "https://www.linkedin.com/",
-    "category": "Startups & Ecosistema Latam"
+    "category": "Startups & Ecosistema Latam",
+    "composioPostId": "urn:li:share:7540829061636501504"
   },
   {
     "id": "130",
