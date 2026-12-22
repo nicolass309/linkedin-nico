@@ -1176,15 +1176,16 @@
   },
   {
     "id": "130",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-22T13:00:00.000Z",
     "title": "El dato que casi ninguna empresa quiere aceptar al cerrar 2026: el 95% de los agentes de IA que fallan no fallan por el modelo",
     "text": "Al cierre de 2026, cerca del 90% de las empresas ya declara estar usando inteligencia artificial en alguna parte de su operación.\n\nPero cuando miras puertas adentro cuántas lograron retorno real de caja, los datos de industria exponen una realidad incómoda:\nEl 95% de los proyectos de agentes que fracasan en empresas no fallan porque el modelo sea \"tonto\". Fallan por el desorden de sus datos internos.\n\nPasa todos los días:\nUna empresa compra licencias caras de IA y espera magia, pero:\n- Sus precios actualizados viven en 4 planillas de Excel distintas que nadie sincroniza.\n- Su CRM tiene la mitad de los clientes duplicados y sin historial de conversaciones.\n- Sus políticas de venta y atención solo existen en la cabeza de dos personas antiguas.\n\nSi conectas un modelo de última generación sobre información desordenada, lo único que consigues es automatizar errores diez veces más rápido.\n\nLas empresas que sí están ganando plata con IA hacen lo contrario:\nPrimero ordenan sus datos, limpian una sola fuente de verdad y recién después sueltan a los agentes sobre un terreno limpio.\n\nAntes de comprar otra herramienta de IA en 2027, hazte la pregunta honesta: ¿los datos de tu empresa están realmente ordenados para que un agente los entienda?",
     "image": "https://linkedin-nico.onrender.com/media/post-130.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-22T18:15:30.043Z",
     "author": "Transformación B2B & Datos",
     "originalUrl": "https://www.microsoft.com/",
-    "category": "IA & Empresas B2B"
+    "category": "IA & Empresas B2B",
+    "composioPostId": "urn:li:share:7541204785773903874"
   },
   {
     "id": "131",
