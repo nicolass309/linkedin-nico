@@ -127,7 +127,13 @@ Basado en el análisis forense de los últimos 365 días (`24/11/2025 – 23/11/
 
 ---
 
-## 🔄 5. Protocolo de Actualización de Este Documento
+## 🔄 5. Protocolo de Actualización Semanal y Mantenimiento Vivo (Activo)
+
+- **Auditoría Semanal Automática (Todos los Lunes a las 10:00 AM CLT / `0 13 * * 1` UTC):**
+  1. Revisa el estado de Render (`/api/health`) y `posts.json` (sincronizando con `git pull origin main`).
+  2. Ejecuta `search_web` sobre los temas de las próximas 2 semanas en cola y tendencias virales de IA, Silicon Valley, X/Reddit/LinkedIn y Chile/Latam.
+  3. **Actualiza en caliente** cualquier post programado si salió una noticia nueva relacionada (ej. anuncios de CES, nuevos modelos, hitos de startups) para que jamás salga un post desactualizado.
+  4. Mantiene siempre **2 semanas de publicaciones ganadoras cubiertas** de lunes a viernes (sin huecos en días hábiles), con fotos reales de impacto y largo 900–1.350 caracteres.
 
 Cada vez que:
 1. Se modifique una ruta en `server.js` o la configuración del cron en GitHub Actions.
