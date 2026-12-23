@@ -1189,15 +1189,16 @@
   },
   {
     "id": "131",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-23T13:00:00.000Z",
     "title": "Y Combinator acaba de mostrar en qué está invirtiendo para 2027 (y por qué los chatbots genéricos ya quedaron fuera)",
     "text": "Si quieres saber qué empresas van a dominar los próximos tres años, mira dónde está poniendo su dinero Y Combinator en su último batch de cierre de 2026.\n\nEl giro fue radical: los típicos \"asistentes genéricos para resumir textos\" prácticamente desaparecieron de las inversiones.\n\nLas 4 grandes apuestas reales de Y Combinator rumbo a 2027:\n\n1. Agentes que operan en múltiples entornos reales:\nSoftware que no se queda en una ventana de chat, sino que entra al ERP, revisa correos, actualiza inventarios y ejecuta tareas completas de backoffice sin supervisión constante.\n\n2. Robótica física e industria pesada:\nCon los modelos visuales y de control madurando, la IA está saliendo de la pantalla para entrar a bodegas, fábricas, logística y minería.\n\n3. Energía e infraestructura:\nEl mayor límite físico de la inteligencia artificial en 2027 ya no es el software: es la electricidad y la congestión de las redes eléctricas para alimentar centros de datos.\n\n4. Biotecnología y salud acelerada por IA:\nEquipos pequeños comprimiendo años de investigación en meses.\n\nLa conclusión es clarísima: la etapa fácil de hacer demos bonitas terminó. En 2027 el capital y los clientes van hacia quienes resuelven problemas complejos del mundo físico y operativo.\n\n¿Cuál de estas 4 áreas ves con mayor potencial real de despegar en Chile y Latinoamérica?",
     "image": "https://linkedin-nico.onrender.com/media/post-131.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-23T17:33:35.618Z",
     "author": "Inspirado en Garry Tan (Y Combinator)",
     "originalUrl": "https://www.ycombinator.com/",
-    "category": "Startups & Y Combinator"
+    "category": "Startups & Y Combinator",
+    "composioPostId": "urn:li:share:7541556626546270208"
   },
   {
     "id": "132",
