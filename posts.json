@@ -1202,15 +1202,16 @@
   },
   {
     "id": "132",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-24T13:00:00.000Z",
     "title": "El 90% del gasto en IA en producción ya no viene de personas chateando: viene de agentes trabajando solos",
     "text": "Un dato de cierre de año publicado por equipos de infraestructura cloud como Vercel resume mejor que cualquier discurso lo que cambió en 2026:\n\nCerca del 90% de los tokens y del gasto real de IA en producción ya no es generado por un humano escribiendo preguntas en un chat.\nEs generado por agentes autónomos ejecutando flujos completos por detrás.\n\nMientras la mayoría de la gente todavía debate si la IA sirve para redactar correos más bonitos, las empresas más rápidas ya cambiaron su arquitectura por completo:\n\n→ Un agente revisa el repositorio cada vez que un desarrollador sube código y detecta errores antes de salir a producción.\n→ Un agente atiende, califica y agenda prospectos en segundos a las 3 de la mañana.\n→ Un agente concilia pagos, revisa facturas y alerta desvíos de caja antes de que el gerente financiero abra su computador.\n\nEl salto real de productividad no ocurre cuando un empleado usa IA 20 minutos al día en una pestaña del navegador.\nOcurre cuando tus procesos críticos corren solos las 24 horas con reglas claras y supervisión humana en los momentos clave.\n\nAl cerrar 2026, ¿en tu empresa la IA sigue siendo una herramienta manual de escritorio o ya tienen flujos corriendo solos en producción?",
     "image": "https://linkedin-nico.onrender.com/media/post-132.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-24T16:40:30.716Z",
     "author": "Infraestructura & Agentes IA",
     "originalUrl": "https://vercel.com/",
-    "category": "Automatización & Producción"
+    "category": "Automatización & Producción",
+    "composioPostId": "urn:li:share:7541905656589471745"
   },
   {
     "id": "133",
