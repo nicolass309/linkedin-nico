@@ -1215,15 +1215,16 @@
   },
   {
     "id": "133",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-25T13:00:00.000Z",
     "title": "Lo que de verdad aprendí construyendo, automatizando y equivocándome en tecnología durante todo 2026",
     "text": "Hoy es 25 de diciembre y el feed baja un poco el ruido, así que vale la pena hacer una pausa honesta sobre lo que realmente dejó este 2026.\n\nFue el año más rápido que me ha tocado vivir en tecnología.\nSalieron modelos nuevos casi cada mes, herramientas que prometían reemplazar equipos enteros y titulares que parecían sacados de ciencia ficción.\n\nPero después de construir sistemas reales, probar decenas de herramientas y también equivocarme varias veces en el camino, me quedo con 4 verdades simples que no pasan de moda:\n\n1. La tecnología más avanzada no sirve de nada si no le ahorra tiempo o le hace ganar dinero a una persona real.\n2. Un equipo pequeño con claridad y buena ejecución siempre le gana a una estructura gigante llena de reuniones.\n3. Automatizar sin criterio solo acelera el desorden; lo simple y bien hecho siempre aguanta mejor en el tiempo.\n4. Al final del día, los negocios siguen construyéndose sobre confianza, cumplimiento y relaciones reales entre personas.\n\nGracias a todos los que leyeron, debatieron, compartieron ideas y construyeron juntos durante este año por acá.\n\nQue tengan una muy feliz Navidad junto a sus familias y equipos. A recargar energía para lo que viene en 2027.",
     "image": "https://linkedin-nico.onrender.com/media/post-133.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-25T15:52:43.182Z",
     "author": "Nicolás Peña Díaz (@nico.innova)",
     "originalUrl": "https://www.linkedin.com/",
-    "category": "Reflexión & Emprendimiento"
+    "category": "Reflexión & Emprendimiento",
+    "composioPostId": "urn:li:share:7542256016852254720"
   },
   {
     "id": "134",
