@@ -117,13 +117,12 @@ Basado en el análisis forense de los últimos 365 días (`24/11/2025 – 23/11/
 - ❌ Muros de texto sin respiración: Párrafos de más de 3 líneas. Usar siempre saltos de línea limpios y listas con guiones.
 - ❌ Posts abstractos sin herramientas ni código: Todo post debe nombrar tecnologías tangibles (N8N, Docker, Zod, Composio, PostgreSQL, FastMCP, Claude Opus 5.5, Claude Sonnet 5.5, GPT-6.1 Sol, DeepSeek V4.1 Flash, Gemini 3.8 Flash, gstack, gbrain, MCP, etc.).
 
-### Moneda de Frontera Verificada (Actualizado al 10 de Noviembre de 2026):
-- **Anthropic**: `Claude Opus 5.5`, `Claude Sonnet 5.5`, `Claude Fable 5.2`, `Claude Mythos 5.2`, `Claude Code`.
-- **OpenAI**: `GPT-6.1 Sol`, `Codex CLI / Cloud`.
-- **Google**: `Gemini 3.8 Flash` y variantes Pro.
-- **DeepSeek**: `DeepSeek V4 / V4.1 Flash`.
-- **Frameworks & Paradigmas**: `Agentic Engineering` (Andrej Karpathy), `gstack` + `gbrain` (Garry Tan / Y Combinator), `Model Context Protocol (MCP)`, `SWE-bench Pro`.
-- **Ecosistema Chile / Latam**: `Fintual`, `Buk`, `Toku`, `Xepelin`, `Vambe`, `Sintropix` (siempre escribir nombres limpios sin `@` ni negritas para etiquetado manual posterior).
+### Moneda de Frontera Verificada (Actualizado al 28 de Diciembre de 2026):
+- **Anthropic**: `Claude Opus 5.6`, `Claude Sonnet 5.6`, `Claude Fable 5.2`, `Claude 3D Build`, `Claude Code`.
+- **OpenAI**: `GPT-6.3 Astra` (1M tokens), `GPT-Ada` (Voyager), `GPT-6 Cyber`, `GPT-Live-1.1`, `Codex CLI`.
+- **Google**: `Gemini 4`, `Gemini Helium`, `Gemini Omni Flash`, `Genie 4`, `Gemini Robotics`.
+- **DeepSeek**: `DeepSeek V4 / V4.1 Flash` (modelos abiertos capturando >60% de tokens masivos).
+- **Ecosistema Chile / CES 2027**: Primer Pabellón País de Chile en CES 2027 (`SimpliRoute`, `Innervycs`, `Politropia`, `Sequre Quantum`, `TrainFes`, `Robomatic Chile`, `Hera Materials`), `Vita` (ronda US$500k Platanus Ventures), `Fintual`, `Buk`, `Toku`, `Xepelin`, `Vambe`, `Sintropix`, `Enter` (primer unicornio AI-native de Latam).
 
 ---
 
