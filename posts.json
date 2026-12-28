@@ -1228,15 +1228,16 @@
   },
   {
     "id": "134",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-28T13:00:00.000Z",
     "title": "Claude Opus 5.6, GPT-6.3 Astra y Gemini Helium: el balance real de quién ganó la carrera de la IA en 2026",
     "text": "En la última semana de diciembre de 2026, los tres grandes laboratorios cerraron el año tirando toda la carne a la parrilla:\n\nAnthropic lanzó Claude Opus 5.6 y Sonnet 5.6 (subiendo incluso a los usuarios gratis a Sonnet 5.6), OpenAI desplegó GPT-6.3 Astra con 1 millón de tokens de contexto junto a GPT-Ada, y Google aceleró el volumen corporativo con Gemini Helium.\n\nTodo el mundo hace la misma pregunta: \"¿Cuál modelo ganó finalmente en 2026?\"\n\nLa respuesta corta es que ya no existe un ganador único para todo, y esa es la mejor noticia posible para cualquier empresa:\n\n→ Anthropic consolidó su trono en código, precisión con herramientas y desarrollo de software profesional.\n→ Google dominó la baja latencia, el volumen masivo y la integración multimodal nativa.\n→ OpenAI mantuvo la mayor distribución global y empujó fuerte en ingeniería profunda, voz en tiempo real y seguridad.\n\n¿El gran ganador real de esta guerra de titanes?\nLos fundadores y las empresas que no se casaron con un solo proveedor.\n\nCuando los modelos compiten ferozmente cada mes, los precios caen y tu ventaja deja de ser \"qué modelo usas\" para pasar a ser qué tan bien conoces a tu cliente y distribuyes tu producto.\n\nAl cerrar 2026, ¿qué combinación de herramientas terminó quedándose fija en tu escritorio?",
     "image": "https://linkedin-nico.onrender.com/media/post-134.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-28T16:03:40.233Z",
     "author": "Balance Tecnológico 2026",
     "originalUrl": "https://deepmind.google/",
-    "category": "IA & Balance 2026"
+    "category": "IA & Balance 2026",
+    "composioPostId": "urn:li:share:7543345936605892608"
   },
   {
     "id": "135",
