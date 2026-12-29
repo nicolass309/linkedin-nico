@@ -1241,15 +1241,16 @@
   },
   {
     "id": "135",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-29T13:00:00.000Z",
     "title": "La guerra silenciosa de 2026 que pocos vieron: los modelos abiertos ya capturan más del 60% del tráfico masivo de IA",
     "text": "Mientras todos los titulares de prensa se pelean por el último lanzamiento millonario de los laboratorios cerrados, en 2026 ocurrió un cambio silencioso que está transformando los costos de toda la industria:\n\nSegún reportes de infraestructura de fin de año, los modelos de pesos abiertos (open-weight) ya capturan más del 60% del volumen masivo de tokens en producción.\n\n¿Por qué tantas empresas técnicas y startups están moviendo su tráfico pesado hacia modelos abiertos como la familia DeepSeek V4 y sus pares?\n\n1. Márgenes de negocio reales:\nPara tareas de alto volumen (clasificar millones de mensajes, extraer datos de documentos, resumir tickets), pagar tarifas de modelos cerrados de frontera destruye tu rentabilidad. Los modelos abiertos hacen ese trabajo por una fracción mínima del costo.\n\n2. Privacidad y soberanía de datos:\nBancos, clínicas y grandes empresas en Latinoamérica necesitan asegurar que la información sensible de sus clientes no salga de su propia infraestructura.\n\n3. Cero dependencia de un solo proveedor:\nSi un proveedor sube precios o cambia sus reglas de un día para otro, tu operación no se detiene.\n\nLa estrategia ganadora para 2027 ya está clara: modelos abiertos y rápidos para el 80% del volumen diario, y modelos cerrados de frontera solo para las decisiones complejas.\n\n¿En tu empresa ya están combinando modelos según costo y privacidad o siguen enviando todo a una sola API?",
     "image": "https://linkedin-nico.onrender.com/media/post-135.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-29T16:30:16.289Z",
     "author": "Arquitectura & Costos IA",
     "originalUrl": "https://vercel.com/",
-    "category": "IA & Negocios B2B"
+    "category": "IA & Negocios B2B",
+    "composioPostId": "urn:li:share:7543715018874224641"
   },
   {
     "id": "136",
