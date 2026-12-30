@@ -1254,15 +1254,16 @@
   },
   {
     "id": "136",
-    "status": "scheduled",
+    "status": "published",
     "scheduledDate": "2026-12-30T13:00:00.000Z",
     "title": "Los 3 tipos de empresas en Chile y Latinoamérica que más dinero van a ganar en 2027 con inteligencia artificial",
     "text": "Al cierre de diciembre, los datos en Chile confirman que la IA ya salió de los pilotos: los Premios Chile PotencIA 2026 crecieron un 36% en postulaciones y startups locales de agentes autónomos como Vita acaban de levantar US$ 500 mil con Platanus Ventures y el cofundador de Fintual para escalar a Estados Unidos.\n\nMirando dónde se está moviendo la caja real rumbo a 2027, hay 3 perfiles claros que van a capturar el mercado:\n\n1. Empresas tradicionales que automaticen su cuello de botella comercial:\nClínicas, gimnasios, inmobiliarias, constructoras y firmas de servicios que dejen de perder clientes por responder lento y conecten WhatsApp, agenda y CRM en un solo flujo.\n\n2. Startups B2B hiper-especializadas en dolores locales:\nEquipos pequeños que resuelvan logística, cobranza, minería o gestión administrativa donde el software genérico de afuera no entiende las reglas locales.\n\n3. Consultoras y agencias que migren de \"vender horas\" a \"instalar sistemas funcionando\":\nQuien siga cobrando por presentaciones largas va a quedar fuera; quien instale sistemas medibles en semanas va a tener lista de espera.\n\n2026 fue el año de probar herramientas. 2027 será el año en que la diferencia se va a notar directamente en el estado de resultados.\n\n¿Cuál de estos 3 frentes va a ser tu prioridad principal al arrancar enero?",
     "image": "https://linkedin-nico.onrender.com/media/post-136.jpg",
-    "publishedAt": null,
+    "publishedAt": "2026-12-30T15:11:39.773Z",
     "author": "Proyecciones Chile & Latam 2027",
     "originalUrl": "https://startupchile.org/",
-    "category": "Startups & Estrategia 2027"
+    "category": "Startups & Estrategia 2027",
+    "composioPostId": "urn:li:share:7544057623780712449"
   },
   {
     "id": "137",
